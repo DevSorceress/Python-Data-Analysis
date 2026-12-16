@@ -10,7 +10,8 @@ A beginner-friendly Jupyter Notebook for learning the fundamentals of Pandas Dat
 
 Open in Google Colab
 
-""Open in Colab" (https://colab.research.google.com/assets/colab-badge.svg)" (https://colab.research.google.com/github/DevSorceress/Python-Data-Analysis/blob/main/pandas-dataframe-ultraquick-tutorial.ipynb)
+""Open in Colab" 
+( https://colab.research.google.com/gist/DevSorceress/e4803e1b8d17f08980a5ebb1a488a500/pandas-dataframe-ultraquick-tutorial.ipynb?hl=ru )
 
 Technologies
 
